@@ -1,0 +1,5 @@
+{
+  "name": "AIDOS — Alatau Investment & Data OS",
+  "description": "B2B PropTech платформа для поиска, анализа и покупки коммерческих земельных участков города Алатау",
+  "requestFramePermissions": ["geolocation"]
+}
